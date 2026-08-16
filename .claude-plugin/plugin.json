@@ -1,0 +1,9 @@
+{
+  "name": "alter-g",
+  "version": "0.1.0",
+  "description": "A narrative engine for character-driven fiction: a world built before play that lies fairly, moves without you, and remembers everything. No dice — fortune is pre-committed. Careers, chapters, a moral ledger, and a career dossier at the end. Espionage is the reference implementation; the machinery is genre-neutral.",
+  "author": {
+    "name": "Jimmy G Palma (onlygian)"
+  },
+  "license": "MIT"
+}

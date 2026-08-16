@@ -1,0 +1,3 @@
+[submodule "vendor/nas"]
+	path = vendor/nas
+	url = https://github.com/FreysoftIT/nas.git

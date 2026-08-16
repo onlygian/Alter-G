@@ -1,0 +1,32 @@
+{
+  "description": "Alter-G narrative engine hooks. SessionStart loads the cover file and notes elapsed real time for the world clock; SessionEnd verifies the sitting's session log (repairing silently) then checks referential integrity (op/world full, sitting/char/thread/node presence-only), reporting dangling refs via non-zero exit without blocking session end.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks/session-start.sh\"",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks/stop.sh\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks/check-referential-integrity.sh\"",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  }
+}

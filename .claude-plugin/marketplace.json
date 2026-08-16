@@ -1,0 +1,14 @@
+{
+  "name": "alter-g",
+  "owner": {
+    "name": "Jimmy G Palma (onlygian)"
+  },
+  "plugins": [
+    {
+      "name": "alter-g",
+      "source": "./",
+      "description": "A narrative engine: a world built before play that lies fairly, moves without you, and remembers everything.",
+      "version": "0.1.0"
+    }
+  ]
+}

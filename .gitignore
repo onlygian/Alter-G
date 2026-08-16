@@ -1,0 +1,47 @@
+# ── OS / editor ──
+.DS_Store
+Thumbs.db
+*.swp
+
+# ── Secrets / local env ──
+.env
+.env.*
+!.env.example
+*.local
+
+# ── Worktrees ──
+.worktrees/
+
+# ── G-Forge runtime state (per-developer / ephemeral — never shared) ──
+.claude/g-forge-approved
+.claude/g-forge-docs-approved
+.claude/journal/
+.claude/compact-state.md
+.claude/reentry.md
+.claude/session-prompt-count
+.claude/session-prompt-count.*
+.claude/session-compaction-count
+.claude/g-forge-agent-log.jsonl
+.claude/context-threshold-offset
+.claude/review-holds
+.claude/tier3-active
+.claude/training-mode
+.claude/training-progress.md
+.claude/telemetry-coverage
+.claude/last-trim
+.claude/last-align
+.claude/coverage-nudge-stamp
+.claude/coverage-nudge-index
+.claude/agent-memory-local/
+.claude/.gh-identity-cache
+.claude/settings.local.json
+.claude/roundtable
+
+# ── G-Forge regenerable output (not project record) ──
+g-docs/agent-output/
+
+# ── G-Forge scaffolding — a separate project (github.com/onlygian/G-Forge) ──
+# Kept on disk so the development workflow runs locally; not published as part
+# of Alter-G. Nothing in the engine depends on it. Re-install with /g-init.
+.claude/
+G-RULES.md
