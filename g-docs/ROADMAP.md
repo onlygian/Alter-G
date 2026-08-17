@@ -2,75 +2,51 @@
 
 ## Active Session
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+━━━━━━━━━━━━━━━━━━━━
 HANDOFF — Alter-G | branch: main
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Done this pass:   · Username migration hllrm -> onlygian COMMITTED and PUSHED
-                    (752228c, ca7679a..752228c). main == origin/main, tree clean.
-                    Legacy noreply alias line dropped on owner call — dead code,
-                    ERE lookup never matches a literal `+`
-                  · /g-retro synthesized g-docs/retros/2026-08-14-m1-waves3-5-
-                    close.md from the 2026-08-14 journal (70 agent · 3 commit ·
-                    3 push · 3 destructive · 1 branch · 8 session · 0 revert)
-                  · Forecast g-docs/forecasts/m1-spine-port.md Outcome table
-                    reconciled: scenario 2 (agent self-attestation) HAPPENED —
-                    7 review rounds, 11 blocking findings behind green reports.
-                    Scenarios 3 and 5 did not happen; scenario 3's dangling-id
-                    negative test stays unevidenced in the journal
-                  · Both gates run on one tree: code MERGE READY (1 minor, the
-                    alias line, since removed) · docs HOLD then READY on r2 —
-                    2 blocking fixed: agent count 69 -> 70 in three files, and a
-                    phantom `git branch -D m1-handoff-backup` instruction retired
-                    (no such ref in refs or reflog — it was carried forward in
-                    the handoff for days without ever existing)
-                  · 3 new doc-reviewer memories: hook registration lives in the
-                    plugin manifest · handoff claims need ref-existence checks ·
-                    ERE-inertness claims need hand-tracing
-Next up:          · Tier-3 round 3 = Wave 6, the M1 human gate and the last open
-                    M1 item. OWNER runs g-docs/qa-scope/m1-round-3-test-plan.md
-                    against the live campaign. First real recall test of the
-                    reframed ledger check 5 — does it reproduce finding 11 and
-                    surface what round 2 missed, without flooding clean beats
-                  · Owner decides: submodule-pin (vendor/nas @ 8f56083) -> ADR or
-                    brief one-liner (carried, still open)
-                  · Due per the checkpoint hook: /g-trim (weekly CLAUDE.md +
-                    agent-memory audit, read-only) and /g-align (brief-deviation
-                    check). Neither blocks
-                  · Queued: 13 review minors (sharpest: ledger.md answerability
-                    sources vs negative-list precedence); op-001 fixture (M2
-                    prep); findings 9/12/13; commit-gate repo scoping (todo row
-                    7); /g-update for session-start.sh drift
-Active context:   · Tree CLEAN, main == origin/main at 752228c. No pending
-                    commit, no sentinel outstanding
-                  · UNVERIFIED and known: the version-check code path in
-                    .claude/hooks/workflow-checkpoint.sh (the background
-                    curl+parse that writes the version cache). The migrated URL
-                    returns 200, but the hook's own fetch is fire-and-forget with
-                    2>/dev/null &, so a silent failure there would only surface
-                    as a missing staleness nudge
-                  · Installed-copy drift, informational: session-start.sh differs
-                    between hooks/ and .claude/hooks/ (real, queued for
-                    /g-update). check-referential-integrity.sh and stop.sh report
-                    "missing" only because hooks/ is Alter-G's own plugin source
-                    while .claude/hooks/ holds the installed G-Forge set — two
-                    different populations, not drift
-                  · feat/session-pack-webhook DELETED on owner instruction, with
-                    hooks/session-pack.sh and its hooks.json registration — an
-                    n8n job-application experiment, deliberately dropped. Do not
-                    resurrect it from reflog while cleaning up
-                  · Playtest campaign LIVE mid-op: <playtest-workspace>/
-                    — Ren Okafor, Vesper City, op 001 signed and unresolved.
-                    Sessions 001-005 are pre-M1 artifacts, out of scope for the
-                    round-3 instrument; round 3 is sitting 006+
-                  · Smoke round: items 1-3 reviewed by owner (SKILL.md wiring OK,
-                    MODAL-1 authoring cost logged, check 5 redesigned), hook run
-                    passed exit 0 on live tree; test-plan skim never completed
-                  · Lessons in force: claim-check agent result blocks — this pass
-                    a DOCS HOLD was itself claim-checked and both findings held;
-                    line-pinned citations go stale, use section anchors; absolute
-                    paths in agent prompts; commit -F file; no PowerShell content
-                    round-trip
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+━━━━━━━━━━━━━━━━━━━━
+Done this pass:   · PUBLIC RELEASE SHIPPED. This repo is live at
+                    github.com/onlygian/Alter-G, MIT, 75 files, root commit
+                    eec4148. Fresh history, so SESSION-CAPTURE.md (employment
+                    and health details) never existed here rather than being
+                    stripped from it
+                  · NAS cleared by its author: FreysoftIT/nas is public + MIT,
+                    Copyright (c) 2026 Francesco Di Ruscio. All 9 seam documents
+                    published with his consent; vendor/nas pinned at 8f56083
+                  · G-Forge scaffolding gitignored rather than forked (.claude/,
+                    G-RULES.md); CLAUDE.md points at onlygian/G-Forge instead
+                  · Both gates passed: DOCS READY + MERGE READY, zero findings.
+                    Doc gate caught 4 blocking errors first, incl. a false MIT
+                    claim about the vendored pin
+                  · Retro: g-docs/retros/2026-08-17-alter-g-public-release.md
+Next up:          · THIS REPO IS NOW THE DEVELOPMENT HOME. G-Heroes is archived
+                    at 88ac58c and is being moved to the graveyard
+                  · Tier-3 round 3 = Wave 6, M1's last open item. Sitting 006 is
+                    OPEN in the live campaign, Close block empty, no verdict yet
+                  · DECIDE: .claude/ is gitignored here, so agent-memory (6
+                    files of hard-won review lessons) and the observer journal
+                    are a single unversioned on-disk copy. Consider un-ignoring
+                    .claude/agent-memory/ so the lessons are backed up
+                  · PROMOTE todo row 7 (commit-gate repo scoping). Three-for-
+                    three: it blocked task 26 in August and blocked this
+                    release commit from every tool. check-commit.sh resolves
+                    --show-toplevel from the SESSION dir before any cd runs, so
+                    a commit in a second repo never sees its own sentinel.
+                    Only the ! prefix gets through. The observer has the same
+                    blind spot — it journalled 1 commit for a session with four
+Active context:   · Clean and level with origin/main at eec4148
+                  · G-Forge works here on disk but is NOT versioned. A fresh
+                    clone gets no scaffolding — run /g-init to reinstall
+                  · New doc-reviewer memory: verify a third party's licence
+                    against the vendored artifact AT ITS PIN, never the upstream
+                    page. A case-insensitive MIT grep false-hits inside
+                    committed/omitted/emitted
+                  · Absolute-path sweeps need all four shapes: D:\, D:/,
+                    MSYS /d/, WSL /mnt/. The MSYS form survived the first pass
+                  · Scope every gate prompt: named files, baseline declared
+                    off-limits, exact commands, expected output, tool-call
+                    target. Unscoped ran 20 min; scoped ran 4 tool calls
+━━━━━━━━━━━━━━━━━━━━
 
 ## Milestones
 
